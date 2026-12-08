@@ -32,6 +32,7 @@ export default defineConfig({
   } : undefined,
   head: [
     ['meta', { name: 'theme-color', content: '#145c57' }],
+    ['meta', { name: 'msvalidate.01', content: '2F6D74370C44F76003E02E303306686B' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }]
   ],
   transformPageData(pageData) {

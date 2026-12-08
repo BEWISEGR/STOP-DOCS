@@ -58,6 +58,8 @@ See Microsoft's [Prepare your app Help for Copilot](https://learn.microsoft.com/
 
 A project site cannot place a favicon at the shared `github.io` domain root. The site includes its own browser favicon; a publisher-controlled custom domain is preferable if you need the domain-root branding behavior described by Microsoft.
 
+The site's public Bing ownership-verification meta tag is maintained in `.vitepress/config.mjs`. Keep it in place after verification unless the site owner approves a change. Publishing the tag does not itself verify ownership or submit the sitemap.
+
 ### Sandbox acceptance questions
 
 After publication and indexing, try these questions in Business Central Copilot Chat. Check the cited article and the substance of the answer, not just whether an answer appears.
@@ -90,4 +92,4 @@ Record pass/fail, the cited URL and any incorrect claims outside the public publ
 
 ## Deployment boundaries
 
-No site has been published, no repository has been created, and no `app.json` help URL has been changed by preparing these files. Hosting configuration, publication approval, Bing indexing, and sandbox testing require access to the chosen services and final URL.
+Building this project does not publish a site, create a repository, change repository visibility, or update an extension manifest. Hosting configuration, publication approval, Bing indexing, and sandbox testing are separate steps requiring access to the chosen services and final URL.
