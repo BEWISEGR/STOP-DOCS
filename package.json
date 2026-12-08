@@ -1,0 +1,22 @@
+{
+  "name": "stop-help",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vitepress dev --host 127.0.0.1",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check-content.mjs",
+    "test": "node --test scripts/check-content.test.mjs",
+    "preview": "vitepress preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "cheerio": "^1.1.2",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0",
+    "vitepress": "^1.6.4"
+  }
+}
