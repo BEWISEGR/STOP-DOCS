@@ -1,6 +1,6 @@
 ---
 layout: home
-title: "STOP Help"
+title: "STOP Help – Business Central extension guides"
 description: "Find practical, task-focused help for the STOP extension for Microsoft Dynamics 365 Business Central."
 hero:
   name: "STOP Help"

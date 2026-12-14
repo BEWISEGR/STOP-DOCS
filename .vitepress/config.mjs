@@ -25,6 +25,7 @@ export default defineConfig({
   title: 'STOP Help',
   description: 'Practical guides for the STOP extension for Microsoft Dynamics 365 Business Central.',
   cleanUrls: true,
+  lastUpdated: true,
   ignoreDeadLinks: false,
   sitemap: site ? {
     hostname: `${site}${base}`,
@@ -44,7 +45,7 @@ export default defineConfig({
     ]);
   },
   themeConfig: {
-    logo: '/favicon.svg',
+    logo: { src: '/favicon.svg', alt: 'STOP Help' },
     siteTitle: 'STOP Help',
     nav: [
       { text: 'Guides', link: '/guides' },
